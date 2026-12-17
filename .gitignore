@@ -4,3 +4,4 @@ exports/
 *.log
 __pycache__/
 output/
+!videos/**/*.mp4

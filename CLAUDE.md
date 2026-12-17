@@ -28,8 +28,9 @@ Format: 9:16, 1080×1920, 30 fps, durasi 30–50 detik, ditutup CTA "+ FOLLOW". 
 6. Cek: `python3 $SA build projects/<nama>` → `stills ... --res 720p`, gabung jadi satu contact sheet (ffmpeg tile) dan
    **lihat dengan Read**. Perbaiki, lalu `python3 $SA make projects/<nama> --name <DATE>_<SLOT>_<slug>`.
    Buka `render/qc/sheet_*.jpg`; perbaiki adegan bermasalah dengan `--scenes sXX`.
-7. Unggah: `bash tools/release.sh DATE projects/<nama>/exports/<file>_vN.mp4` (GitHub Release tag `video-DATE`).
-8. Commit project (tanpa render/exports — sudah di .gitignore) dan push langsung ke `main`.
+7. Simpan video: `bash tools/publish_video.sh projects/<nama>/exports/<file>_vN.mp4 <DATE>_<SLOT>_<slug>` → `videos/YYYY-MM/`.
+   (GitHub Release tidak diizinkan dari sesi cloud; video disimpan di repo, ±11 MB per video.)
+8. Commit project + video (render/exports sudah di .gitignore) dan push langsung ke `main`.
 
 ## Pelajaran yang sudah terbukti (hindari bug lama)
 - Target kamera: pakai **objek karakter** (`target: hero`) — string id (`'kid0'`) membidik KAKI.

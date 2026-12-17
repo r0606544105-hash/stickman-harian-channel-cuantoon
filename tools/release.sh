@@ -4,7 +4,7 @@ set -e
 REPO=r0606544105-hash/stickman-harian-channel-cuantoon
 DATE=$1; shift
 TAG="video-$DATE"
-ID=$(gh api "repos/$REPO/releases/tags/$TAG" --jq .id 2>/dev/null || true)
+ID=$(gh api "repos/$REPO/releases/tags/$TAG" --jq .id 2>/dev/null) || ID=""
 if [ -z "$ID" ]; then
   ID=$(gh api "repos/$REPO/releases" -f tag_name="$TAG" -f target_commitish=main -f name="Video $DATE" -f body="Video stickman harian untuk $DATE (pagi 07.00 WIB, siang 12.00 WIB)." --jq .id)
 fi

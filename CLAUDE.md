@@ -30,7 +30,15 @@ Format: 9:16, 1080×1920, 30 fps, durasi 30–50 detik, ditutup CTA "+ FOLLOW". 
    Buka `render/qc/sheet_*.jpg`; perbaiki adegan bermasalah dengan `--scenes sXX`.
 7. Simpan video: `bash tools/publish_video.sh projects/<nama>/exports/<file>_vN.mp4 <DATE>_<SLOT>_<slug>` → `videos/YYYY-MM/`.
    (GitHub Release tidak diizinkan dari sesi cloud; video disimpan di repo, ±11 MB per video.)
-8. Commit project + video (render/exports sudah di .gitignore) dan push langsung ke `main`.
+8. Tulis caption untuk posting MANUAL: `videos/YYYY-MM/<nama>.caption.md` (contoh: `videos/2026-12/*.caption.md`).
+   Isi: judul YouTube Shorts (≤100 karakter, hook + emoji, akhiri `#shorts`), deskripsi 2–4 kalimat yang nyambung dengan
+   cerita + slang naskah + ajakan Follow, 8–10 hashtag (selalu `#shorts #stickman #fyp` + topik), dan caption singkat TikTok/Reels.
+   Jangan spoiler twist di judul secara gamblang — bikin penasaran.
+9. Commit project + video (render/exports sudah di .gitignore) dan push langsung ke `main`.
+
+## Larangan
+- **Jangan upload/posting ke platform mana pun** (YouTube, TikTok, dll.) dan jangan sentuh channel "the-quiet-stickman".
+  Semua posting dilakukan manual oleh pemilik channel; tugas Claude hanya membuat video + caption.
 
 ## Pelajaran yang sudah terbukti (hindari bug lama)
 - Target kamera: pakai **objek karakter** (`target: hero`) — string id (`'kid0'`) membidik KAKI.

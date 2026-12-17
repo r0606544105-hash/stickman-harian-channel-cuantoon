@@ -9,7 +9,8 @@ Format: 9:16, 1080×1920, 30 fps, durasi 30–50 detik, ditutup CTA "+ FOLLOW". 
   Ambil: `python3 tools/naskah.py <YYYY-MM-DD> <pagi|siang> --out <file>`. **Jangan mengubah isi naskah.**
 - Suara: Google Gemini TTS, suara **Achird** (pilihan pemilik channel). `tools/tts_gemini.py` — API key disuntikkan proxy
   (network secret `generativelanguage.googleapis.com`, header `x-goog-api-key`); tidak ada env var yang perlu diisi.
-  Model dicoba berurutan 3.8-flash-tts → 2.5-flash → 2.5-pro bila kuota harian (10 req/model, paket gratis) habis.
+  Model utama **gemini-3.8-flash-tts** (pilihan pemilik channel, kualitas terbaik). Cadangan 2.5-flash HANYA bila kuota
+  harian 3.8 (10 req, paket gratis) habis — sebutkan di ringkasan bila cadangan terpakai. (2.5-pro tidak punya kuota gratis.)
   **Jangan generate ulang tanpa alasan**: kuota kecil.
 - Contoh project yang sudah lolos QC: `projects/2026-12-17_pagi_lubang-tutup-pulpen/`, `projects/2026-12-17_siang_kantong-kecil-jeans/`.
   Salin pola dari sana (lib/common.js, struktur adegan, overlay CTA Follow).

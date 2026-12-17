@@ -41,7 +41,7 @@ def main():
     p.add_argument("--text-file", required=True)
     p.add_argument("--voice", default="Achird")
     p.add_argument("--out", required=True)
-    p.add_argument("--model", default="gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts",
+    p.add_argument("--model", default="gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts",
                    help="comma-separated; the next model is tried when one hits its quota (HTTP 429)")
     p.add_argument("--style", default=DEFAULT_STYLE)
     a = p.parse_args()

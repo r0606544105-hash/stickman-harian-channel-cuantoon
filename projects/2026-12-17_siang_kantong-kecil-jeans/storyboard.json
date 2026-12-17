@@ -1,0 +1,113 @@
+{
+ "title": "jeans",
+ "fps": 30,
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "audio": "audio/narration.mp3",
+ "timingSource": "estimated",
+ "backend3d": "lite",
+ "mode": "3d",
+ "defaultTransition": {
+  "type": "whip",
+  "dur": 0.35,
+  "dir": "left"
+ },
+ "captionStyle": {
+  "y": 0.7,
+  "sizeRel": 0.062,
+  "highlight": "#ffd23f"
+ },
+ "grade": {
+  "vignette": 0.22
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "startWord": 0
+  },
+  {
+   "id": "s02",
+   "startWord": 10,
+   "transition": {
+    "type": "zoom",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s03",
+   "startWord": 20,
+   "transition": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": "right"
+   }
+  },
+  {
+   "id": "s04",
+   "startWord": 23,
+   "transition": {
+    "type": "zoom",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s05",
+   "startWord": 34,
+   "transition": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": "left"
+   }
+  },
+  {
+   "id": "s06",
+   "startWord": 39,
+   "transition": {
+    "type": "dip",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s07",
+   "startWord": 44,
+   "transition": {
+    "type": "zoom",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s08",
+   "startWord": 57,
+   "transition": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": "left"
+   }
+  },
+  {
+   "id": "s09",
+   "startWord": 62,
+   "transition": {
+    "type": "flash",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s10",
+   "startWord": 79,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.4
+   }
+  },
+  {
+   "id": "s11",
+   "startWord": 90,
+   "transition": {
+    "type": "whip",
+    "dur": 0.35,
+    "dir": "up"
+   }
+  }
+ ]
+}
